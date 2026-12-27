@@ -13,12 +13,12 @@ on:
       rg_name:
         description: "Put the name of the resource group to use"
         required: true
-        default: "azure-aks-tools-rg"
+        default: "maha-ghariani-rg-dev"
         type: string
       cluster_name:
         description: "Put the name of the AKS cluster to use"
         required: true
-        default: "aks-tools-racha"
+        default: "maha-ghariani-aks-dev"
         type: string
 permissions:
   id-token: write
